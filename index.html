@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Latihan mandiri kalkulus Bab 10–11 dengan grafik interaktif, petunjuk bertahap, dan pembahasan.">
+  <meta name="theme-color" content="#102348">
+  <title>PR Kalkulus Lanjutan · Bab 10–11</title>
+  <link rel="icon" type="image/svg+xml" href="./icon.svg">
+  <link rel="stylesheet" href="./vendor/katex/katex.min.css">
+  <link rel="stylesheet" href="./style.css">
+  <script defer src="./vendor/katex/katex.min.js"></script>
+  <script defer src="./questions.js"></script>
+  <script defer src="./graphs.js"></script>
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <a href="#main" class="skip" id="skip">Ke latihan</a>
+  <header class="top">
+    <div class="wrap top-inner">
+      <a class="brand" href="#10.1"><span class="brand-mark" aria-hidden="true">∫</span><span id="brand">Ruang Latihan</span></a>
+      <div class="languages" id="languages" role="group" aria-label="Bahasa">
+        <button type="button" data-lang="id" aria-pressed="true" aria-label="Bahasa Indonesia">ID</button>
+        <button type="button" data-lang="en" aria-pressed="false" aria-label="English">EN</button>
+      </div>
+    </div>
+  </header>
+  <div class="wrap">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-content">
+        <p class="hero-kicker" id="hero-kicker">BAB 10–11 · 27 SOAL</p>
+        <h1 id="hero-title">PR Kalkulus Lanjutan</h1>
+        <p id="hero-lead">Limit, turunan, dan integral. Kerjakan dulu, lalu bandingkan langkahnya dengan pembahasan.</p>
+      </div>
+      <svg class="hero-graph" viewBox="0 0 360 176" aria-hidden="true">
+        <defs>
+          <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M 24 0 H 0 V 24" fill="none" stroke="#b1c1e0" stroke-opacity=".30"/></pattern>
+          <linearGradient id="hero-area" x2="0%" y2="100%"><stop stop-color="#bcf4d9" stop-opacity=".65"/><stop offset="1" stop-color="#bcf4d9" stop-opacity=".07"/></linearGradient>
+        </defs>
+        <rect fill="url(#grid)" width="336" height="168" x="12" y="7" rx="14"/>
+        <path d="M23 121h312M90 21v137" stroke="#a7c1e0" stroke-opacity=".70"/>
+        <path d="M91 121 C126 85 142 54 176 54 C201 54 214 68 226 82 L226 121 Z" fill="url(#hero-area)"/>
+        <path d="M32 148 C60 148 78 133 91 121 C126 85 142 54 176 54 C211 54 227 87 251 109 C281 137 303 147 330 142" fill="none" stroke="#bdf7db" stroke-width="3.3" stroke-linecap="round"/>
+        <path d="m168 56 109 55" stroke="#f8bf82" stroke-width="2.4" stroke-dasharray="6 5" stroke-linecap="round"/>
+        <path d="M226 82v39" stroke="#bdf7db" stroke-opacity=".72" stroke-dasharray="3 4"/>
+        <circle cx="226" cy="82" r="4.8" fill="#f8bf82" stroke="#102348" stroke-width="1.6"/>
+        <text x="317" y="114" fill="#cadcf5" font-size="12">x</text><text x="99" y="25" fill="#cadcf5" font-size="12">y</text>
+      </svg>
+    </section>
+    <div class="workspace">
+      <aside id="rail" aria-label="Navigasi latihan"></aside>
+      <main id="main" tabindex="-1"><noscript>Aktifkan JavaScript untuk membuka latihan dan pembahasan.</noscript></main>
+    </div>
+  </div>
+  <footer class="wrap footer"><span id="footer-copy">Progres tersimpan di browser ini.</span></footer>
+  <span class="sr-only" id="announce" role="status"></span>
+</body>
+</html>
